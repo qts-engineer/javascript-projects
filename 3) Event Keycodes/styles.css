@@ -1,9 +1,9 @@
 /*
-=============== 
+==============
 Fonts
-===============
+==============
 */
-@import url("https://fonts.googleapis.com/css?family=Open+Sans|Roboto:400,700&display=swap");
+@import url('https://fonts.googleapis.com/css?family=Open+Sans|Roboto:400,700&display=swap');
 
 /*
 =============== 
@@ -45,8 +45,8 @@ Variables
   --clr-green-dark: rgb(37, 187, 50);
   --clr-green-light: hsl(125, 71%, 66%);
   /* font family */
-  --ff-primary: "Roboto", sans-serif;
-  --ff-secondary: "Open Sans", sans-serif;
+  --ff-primary: 'Roboto', sans-serif;
+  --ff-secondary: 'Open Sans', sans-serif;
   /* transition */
   --transition: all 0.3s linear;
   /* letter-spacing */
@@ -77,8 +77,13 @@ Global Styles
 
 body {
   font-family: var(--ff-secondary);
-  background: linear-gradient(to top left, rgba(218, 226, 236, 0.5), rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-  rgba(218, 226, 236, 0.5);
+  background: linear-gradient(
+      to top left,
+      rgba(218, 226, 236, 0.5),
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    rgba(218, 226, 236, 0.5);
   color: var(--clr-grey-1);
   line-height: 1.5;
   font-size: 0.875rem;
@@ -199,7 +204,6 @@ p {
   font-weight: bolder;
 }
 
-
 /* header */
 .heading {
   background: var(--clr-grey-10);
@@ -209,13 +213,12 @@ p {
   border-bottom: 4px solid;
 }
 
-
 /* styling */
 
-main{
+main {
   width: 100%;
 }
-main h2{
+main h2 {
   text-transform: none;
   background: var(--clr-black);
   border-radius: var(--radius);
@@ -227,7 +230,7 @@ main h2{
   color: white;
 }
 
-.key-info{
+.key-info {
   display: grid;
   grid-template-columns: [start]1fr [col-1]1fr [end];
   margin: 0 auto;
@@ -240,28 +243,23 @@ main h2{
   box-shadow: var(--red-shadow);
 }
 
-
-.info-1{
+.info-1 {
   grid-column: start/end;
   margin-bottom: 2rem;
   border-bottom: 1px solid;
 }
-.info-2:nth-child(even){
+.info-2:nth-child(even) {
   border-right: 1px solid;
 }
 
-.info-1 h3, 
-.info-2 h4{
+.info-1 h3,
+.info-2 h4 {
   color: var(--clr-white);
 }
 .info-1 h1,
 .info-2 h3 {
   color: var(--clr-red-dark);
 }
-
-
-
-
 
 /* footer */
 
@@ -273,7 +271,7 @@ footer {
 }
 
 footer a {
-  color: #489FB5;
+  color: #489fb5;
   transition: var(--transition);
   font-weight: bold;
 }
@@ -293,15 +291,15 @@ footer a:hover,
 }
 
 #twitter i {
-  color: #00A7E7;
+  color: #00a7e7;
 }
 
 #instagram i {
-  color: #EA6960;
+  color: #ea6960;
 }
 
 #linkedin i {
-  color: #0073B1;
+  color: #0073b1;
 }
 
 #twitter i:hover,
